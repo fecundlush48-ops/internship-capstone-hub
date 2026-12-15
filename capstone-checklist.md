@@ -1,0 +1,4 @@
+- [x] Capstone problem statement and architecture diagram approved
+- [x] Core API endpoints and database schema implemented
+- [ ] Mid-point sprint demo presented to assigned mentor
+- [ ] Production deployment and pre-placement evaluation completed
